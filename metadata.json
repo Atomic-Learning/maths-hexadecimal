@@ -1,0 +1,15 @@
+{
+    "title": "Maths: Hexadecimal Numbers",
+    "slug": "maths-hexadecimal",
+    "description": "An introduction to base-16 numbers, hex digits, and how hexadecimal represents values compactly.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "maths"
+    ],
+    "duration": 4,
+    "prerequisites": [],
+    "related": [
+    ]
+}
