@@ -21,7 +21,7 @@ Convert small decimal values to hex by grouping into powers of 16:
 
 | Decimal | Hex | Powers of 16 breakdown |
 | --- | --- | --- |
-| 10 | A | $10 \times 16^0$ |
+| 8 | 8 | $8 \times 16^0$ |
 | 15 | F | $15 \times 16^0$ |
 | 16 | 10 | $1 \times 16^1 + 0 \times 16^0$ |
 | 255 | FF | $15 \times 16^1 + 15 \times 16^0$ |
