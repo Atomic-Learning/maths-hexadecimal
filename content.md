@@ -19,42 +19,13 @@ Each position represents a power of 16, just like each position in base 10 repre
 
 Convert small decimal values to hex by grouping into powers of 16:
 
-<table>
-<thead>
-<tr>
-<th>Decimal</th>
-<th>Hex</th>
-<th>Powers of 16 breakdown</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>10</td>
-<td>A</td>
-<td>$10 \times 16^0$</td>
-</tr>
-<tr>
-<td>15</td>
-<td>F</td>
-<td>$15 \times 16^0$</td>
-</tr>
-<tr>
-<td>16</td>
-<td>10</td>
-<td>$1 \times 16^1 + 0 \times 16^0$</td>
-</tr>
-<tr>
-<td>255</td>
-<td>FF</td>
-<td>$15 \times 16^1 + 15 \times 16^0$</td>
-</tr>
-<tr>
-<td>4096</td>
-<td>1000</td>
-<td>$1 \times 16^3 + 0 \times 16^2 + 0 \times 16^1 + 0 \times 16^0$</td>
-</tr>
-</tbody>
-</table>
+| Decimal | Hex | Powers of 16 breakdown |
+| --- | --- | --- |
+| 10 | A | $10 \times 16^0$ |
+| 15 | F | $15 \times 16^0$ |
+| 16 | 10 | $1 \times 16^1 + 0 \times 16^0$ |
+| 255 | FF | $15 \times 16^1 + 15 \times 16^0$ |
+| 4096 | 1000 | $1 \times 16^3 + 0 \times 16^2 + 0 \times 16^1 + 0 \times 16^0$ |
 
 # Why Hex Is Useful
 
